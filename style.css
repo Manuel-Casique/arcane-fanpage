@@ -153,6 +153,8 @@ body {
     top: 654px;
     width: 392px;
     height: 157px;
+    transform: rotate(8deg);
+    transform-origin: top left;
 }
 .el-I2168-7-11-47 {
     position: absolute;
@@ -187,6 +189,8 @@ body {
     font-family: 'Poppins', sans-serif;
     font-size: 11px;
     line-height: 16px;
+    transform: rotate(15deg);
+    transform-origin: top left;
 }
 .el-2130-75 {
     position: absolute;
@@ -205,6 +209,7 @@ body {
     top: 1316px;
     width: 656px;
     height: 473px;
+    z-index: 1;
 }
 #stream-I2168-15-11-66 {
     position: absolute;
@@ -223,6 +228,8 @@ body {
     top: 1428px;
     width: 340px;
     height: 324px;
+    overflow: hidden;
+    z-index: 2;
 }
 #rectangle-17-2168-20 {
     position: absolute;
@@ -231,7 +238,7 @@ body {
     width: 327px;
     height: 269px;
     background-image: url('images/rectangle_17.png');
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
@@ -241,6 +248,7 @@ body {
     top: 1720px;
     width: 557px;
     height: 333px;
+    z-index: 3;
 }
 #diseo-sin-ttulo-8-photoroom-1-2083-5 {
     position: absolute;
@@ -272,7 +280,7 @@ body {
     top: 45px;
     width: 436px;
     height: 288px;
-    background-image: url('images/diseno_sin_titulo__6_-photoroom_1.png');
+    background-image: url('images/jinx_pistola.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
