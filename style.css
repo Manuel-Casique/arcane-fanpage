@@ -202,11 +202,13 @@ body {
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+    filter: saturate(0) contrast(0.4) opacity(0.2);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 60px), 0 100%);
 }
 #stream-2168-15 {
     position: absolute;
-    left: 60px;
-    top: 1380px;
+    left: 5px;
+    top: 1360px;
     width: 656px;
     height: 473px;
     z-index: 1;
@@ -246,92 +248,75 @@ body {
 }
 #group-6-2121-59 {
     position: absolute;
-    left: -180px;
-    top: 1760px;
+    left: -137px;
+    top: 1720px;
     width: 557px;
     height: 333px;
     z-index: 3;
-    transform: scale(0.65);
+    transform: rotate(-15deg);
 }
 #diseo-sin-ttulo-8-photoroom-1-2083-5 {
     position: absolute;
-    left: 0px;
-    top: 0px;
-    width: 436px;
-    height: 288px;
+    left: 99.45px;
+    top: -57.24px;
+    width: 219.09px;
+    height: 389.49px;
     background-image: url('images/diseno_sin_titulo__8_-photoroom_1.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    transform: rotate(-90deg);
+    z-index: 1;
+    transform: rotate(-81.44deg);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
 #diseo-sin-ttulo-7-photoroom-1-2083-3 {
     position: absolute;
-    left: 59px;
-    top: 32px;
-    width: 436px;
-    height: 288px;
+    left: 156.43px;
+    top: -20.57px;
+    width: 212.14px;
+    height: 377.14px;
     background-image: url('images/diseno_sin_titulo__7_-photoroom_1.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    transform: rotate(-90deg);
+    z-index: 2;
+    transform: rotate(-80.41deg);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
 #jinx-pistola-2083-4 {
     position: absolute;
-    left: 121px;
-    top: 45px;
-    width: 436px;
-    height: 288px;
+    left: 224.98px;
+    top: -13.7px;
+    width: 228.04px;
+    height: 405.41px;
     background-image: url('images/jinx_pistola.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    transform: rotate(-90deg);
+    z-index: 3;
+    transform: rotate(-81.08deg);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
-#group-17-2144-40 {
+#foros-fondo {
     position: absolute;
-    left: -170px;
-    top: 1976px;
-    width: 779px;
-    height: 887px;
-    clip-path: polygon(0 0, 100% 5%, 100% 100%, 0% 100%);
-}
-#mask-group-2144-18 {
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    width: 779px;
-    height: 887px;
-    overflow: hidden;
-}
-#jinx-doritos-promo-art-1-2137-4 {
-    position: absolute;
-    left: 1px;
-    top: -119px;
-    width: 1518px;
-    height: 1007px;
-    background-image: url('images/jinx_doritos_promo_art__1.png');
+    left: 0;
+    top: 1965px;
+    width: 402px;
+    height: 888px;
+    background-image: url('images/FOROS FONDO.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+    z-index: 2;
 }
-#rectangle-11-2085-12 {
-    position: absolute;
-    left: 9px;
-    top: 0px;
-    width: 766px;
-    height: 880px;
-    background-color: #BC009D;
-    mix-blend-mode: color;
-    opacity: 0.8;
-}
+
 #galeria-2236-27 {
     position: absolute;
     left: 13px;
     top: 2023px;
     width: 627px;
     height: 423px;
+    z-index: 2;
 }
 #galeria-I2236-27-40-10 {
     position: absolute;
@@ -350,309 +335,53 @@ body {
     font-family: 'Unpopular Montage', sans-serif;
     font-size: 64px;
     line-height: 81px;
+    transform: rotate(-5deg);
 }
-#group-16-2144-39 {
+
+#grupo-comentarios {
     position: absolute;
-    left: -42px;
+    left: 0px;
     top: 2177px;
-    width: 412px;
-    height: 74px;
-}
-#rectangle-25-2144-33 {
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    width: 219px;
-    height: 27px;
-    background-image: url('images/rectangle_25.svg');
+    width: 370px;
+    height: 442px;
+    background-image: url('images/GRUPO DE COMENTARIOS.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+    z-index: 2;
 }
-#rectangle-24-2144-29 {
-    position: absolute;
-    left: 25px;
-    top: 10px;
-    width: 387px;
-    height: 64px;
-    background-color: #1E1E1E;
-}
-#zaunite_mechanic-2181-90 {
-    position: absolute;
-    left: 18px;
-    top: 2181px;
-    width: 118px;
-    height: 20px;
-    color: #070C08;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 18px;
-}
-#el-verdadero-enemigo-de-la-serie-no-es-silco-ni-la-toxina-de-zaun-es-mel-medarda-metindose-en-el-2181-92 {
-    position: absolute;
-    left: 14px;
-    top: 2211px;
-    width: 326px;
-    height: 35px;
-    color: #DEDEDE;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
-}
-#group-18-2144-41 {
-    position: absolute;
-    left: -57px;
-    top: 2264px;
-    width: 387px;
-    height: 78px;
-}
-#rectangle-25-2144-43 {
-    position: absolute;
-    left: 15px;
-    top: 0px;
-    width: 219px;
-    height: 27px;
-    background-image: url('images/rectangle_25.svg');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#rectangle-24-2144-42 {
-    position: absolute;
-    left: 0px;
-    top: 14px;
-    width: 387px;
-    height: 64px;
-    background-color: #1E1E1E;
-}
-#roro_mechanic-2181-88 {
-    position: absolute;
-    left: 18px;
-    top: 2268px;
-    width: 131px;
-    height: 20px;
-    color: #070C08;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 18px;
-}
-#si-jayce-hubiera-gastado-la-mitad-del-tiempo-que-pasa-mirando-a-viktor-con-ojos-de-2181-94 {
-    position: absolute;
-    left: 14px;
-    top: 2299px;
-    width: 274px;
-    height: 34px;
-    color: #DEDEDE;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
-}
-#group-19-2144-45 {
-    position: absolute;
-    left: -111px;
-    top: 2355px;
-    width: 387px;
-    height: 78px;
-}
-#rectangle-25-2144-47 {
-    position: absolute;
-    left: 69px;
-    top: 0px;
-    width: 219px;
-    height: 27px;
-    background-image: url('images/rectangle_25.svg');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#rectangle-24-2144-46 {
-    position: absolute;
-    left: 0px;
-    top: 14px;
-    width: 387px;
-    height: 64px;
-    background-color: #1E1E1E;
-}
-#council_watchdog-2181-86 {
-    position: absolute;
-    left: 18px;
-    top: 2359px;
-    width: 147px;
-    height: 20px;
-    color: #000000;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 18px;
-}
-#bueno-al-menos-a-mel-no-la-convirtieron-en-cenizas-de-nesquik-2181-99 {
-    position: absolute;
-    left: 14px;
-    top: 2388px;
-    width: 238px;
-    height: 34px;
-    color: #DEDEDE;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
-}
+
 #group-9-2130-70 {
     position: absolute;
     left: 82px;
     top: 2391px;
     width: 503px;
     height: 438px;
+    z-index: 3;
 }
 #de-los-callejones-de-zaun-a-los-laboratorios-de-piltover-cada-rostro-en-esta-historia-acarrea-el-peso-de-una-revolucin-aqu-encontrars-a-los-hroes-villanos-y-sobrevivientes-que-dividieron-a-3-photoroom-1-2130-69 {
     position: absolute;
-    left: 15px;
-    top: 0px;
-    width: 489px;
-    height: 435px;
-    background-image: url('images/img_long_1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#de-los-callejones-de-zaun-a-los-laboratorios-de-piltover-cada-rostro-en-esta-historia-acarrea-el-peso-de-una-revolucin-aqu-encontrars-a-los-hroes-villanos-y-sobrevivientes-que-dividieron-a-2-photoroom-1-2130-68 {
-    position: absolute;
     left: 0px;
-    top: 17px;
-    width: 457px;
-    height: 421px;
-    background-image: url('images/img_long_2.png');
+    top: -10px;
+    width: 320px;
+    height: 439px;
+    background-image: url('images/VI.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
 }
-#group-20-2144-49 {
+
+#fondo-galeria {
     position: absolute;
-    left: -155px;
-    top: 2446px;
-    width: 387px;
-    height: 78px;
-}
-#rectangle-25-2144-51 {
-    position: absolute;
-    left: 113px;
-    top: 0px;
-    width: 219px;
-    height: 27px;
-    background-image: url('images/rectangle_25.svg');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#rectangle-24-2144-50 {
-    position: absolute;
-    left: 0px;
-    top: 14px;
-    width: 387px;
-    height: 64px;
-    background-color: #1E1E1E;
-}
-#cupcake_fan-2144-37 {
-    position: absolute;
-    left: 18px;
-    top: 2450px;
-    width: 100px;
-    height: 20px;
-    color: #000000;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 18px;
-}
-#yo-solo-necesito-que-caitlyn-y-vi-hablen-cinco-minutos-sin-2181-103 {
-    position: absolute;
-    left: 14px;
-    top: 2481px;
-    width: 187px;
-    height: 34px;
-    color: #FFFFFF;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
-}
-#group-24-2181-168 {
-    position: absolute;
-    left: -180px;
-    top: 2541px;
-    width: 387px;
-    height: 78px;
-}
-#rectangle-25-2181-170 {
-    position: absolute;
-    left: 138px;
-    top: 0px;
-    width: 219px;
-    height: 27px;
-    background-image: url('images/rectangle_25.svg');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#rectangle-24-2181-169 {
-    position: absolute;
-    left: 0px;
-    top: 14px;
-    width: 387px;
-    height: 64px;
-    background-color: #1E1E1E;
-}
-#pekas-2181-171 {
-    position: absolute;
-    left: 18px;
-    top: 2545px;
-    width: 100px;
-    height: 20px;
-    color: #000000;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 18px;
-}
-#el-jayvik-es-reeeeeeaaaaaaallllll-2181-172 {
-    position: absolute;
-    left: 17px;
-    top: 2574px;
-    width: 156px;
-    height: 35px;
-    color: #FFFFFF;
-    font-family: 'Poppins', sans-serif;
-    font-size: 12px;
-    line-height: 18px;
-}
-#group-7-2121-60 {
-    position: absolute;
-    left: -347px;
+    left: 0;
     top: 2619px;
-    width: 1097px;
-    height: 1123px;
-}
-#diseo-sin-ttulo-3-1-3-2091-18 {
-    position: absolute;
-    left: 138px;
-    top: 0px;
-    width: 844px;
-    height: 722px;
-    background-image: url('images/diseno_sin_titulo__3___1__3.png');
+    width: 402px;
+    height: 1124px;
+    background-image: url('images/FONDO GALERIA.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
-}
-#diseo-sin-ttulo-5-photoroom-2-2091-19 {
-    position: absolute;
-    left: 0px;
-    top: 283px;
-    width: 1097px;
-    height: 840px;
-    background-image: url('images/diseno_sin_titulo__5_-photoroom_2.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
+    z-index: 1;
 }
 #galeria-2168-31 {
     position: absolute;
@@ -660,6 +389,7 @@ body {
     top: 2851px;
     width: 627px;
     height: 423px;
+    z-index: 2;
 }
 #galeria-I2168-31-35-51 {
     position: absolute;
@@ -672,128 +402,17 @@ body {
     font-size: 64px;
     line-height: 81px;
 }
-#on-twitter_x__credits_-0homi_-1-2163-45 {
+#galeria-fotos {
     position: absolute;
-    left: 35px;
-    top: 2980px;
-    width: 178px;
-    height: 178px;
-    background-image: url('images/on_twitter_x_credits__0homi_1.png');
+    left: 23px;
+    top: 2920px;
+    width: 355px;
+    height: 607px;
+    background-image: url('images/GALERIA.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
-}
-#silco-jinx-1-2163-46 {
-    position: absolute;
-    left: 225px;
-    top: 2980px;
-    width: 143px;
-    height: 143px;
-    background-image: url('images/silco___jinx___1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#574490496235620838-1-2163-47 {
-    position: absolute;
-    left: 225px;
-    top: 3143px;
-    width: 143px;
-    height: 178px;
-    background-image: url('images/574490496235620838_1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#todas-las-publicaciones-instagram-1-2163-49 {
-    position: absolute;
-    left: 33px;
-    top: 3173px;
-    width: 180px;
-    height: 210px;
-    background-image: url('images/todas_las_publicaciones___instagram_1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#ncarts-ncarts____-on-x-1-1-2185-9 {
-    position: absolute;
-    left: 225px;
-    top: 3341px;
-    width: 142px;
-    height: 184px;
-    background-image: url('images/ncarts___ncarts___on_x__1__1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#the-hex-core-1-2163-48 {
-    position: absolute;
-    left: 36px;
-    top: 3398px;
-    width: 175px;
-    height: 175px;
-    background-image: url('images/the_hex-core_1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#group-15-2144-11 {
-    position: absolute;
-    left: -98px;
-    top: 3548px;
-    width: 621px;
-    height: 659px;
-}
-#group-8-2121-61 {
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    width: 621px;
-    height: 659px;
-}
-#imagen_2026-06-01_214654687-photoroom-1-2085-15 {
-    position: absolute;
-    left: 0px;
-    top: 0px;
-    width: 621px;
-    height: 659px;
-    background-image: url('images/imagen_2026-06-01_214654687-photoroom_1.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-    filter: saturate(0.2) contrast(0.6) opacity(0.4);
-}
-#rectangle-7-2085-14 {
-    position: absolute;
-    left: 34px;
-    top: 51px;
-    width: 559px;
-    height: 556px;
-    background-color: #DEDEDE;
-    mix-blend-mode: color;
-}
-#image-3-2163-27 {
-    position: absolute;
-    left: 113px;
-    top: 3618px;
-    width: 176px;
-    height: 99px;
-    background-image: url('images/image_3.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-#image-4-2144-31 {
-    position: absolute;
-    left: 120px;
-    top: 3634px;
-    width: 162px;
-    height: 83px;
-    background-image: url('images/image_4.png');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
+    z-index: 2;
 }
 #group-22-2181-71 {
     position: absolute;
@@ -806,11 +425,12 @@ body {
     gap: 4px;
     justify-content: space-between;
     align-items: flex-start;
+    z-index: 5;
 }
 #legales-2181-72 {
     width: 59px;
     height: 20px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 10px;
     font-weight: 700;
@@ -819,7 +439,7 @@ body {
 #terminos-y-condiciones-2181-73 {
     width: 101px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 8px;
     font-weight: 500;
@@ -828,7 +448,7 @@ body {
 #declaracin-de-privacidad-2181-74 {
     width: 110px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 8px;
     font-weight: 500;
@@ -837,7 +457,7 @@ body {
 #acerca-de-las-cookies-y-tecnologias-2181-75 {
     width: 151px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 8px;
     font-weight: 500;
@@ -846,7 +466,7 @@ body {
 #declaracin-de-accesibilidad-2181-76 {
     width: 122px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 8px;
     font-weight: 500;
@@ -855,7 +475,7 @@ body {
 #preferencias-sobre-cookies-2181-77 {
     width: 122px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 8px;
     font-weight: 500;
@@ -871,11 +491,12 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-start;
+    z-index: 5;
 }
 #contacto-2181-79 {
     width: 71px;
     height: 20px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Inter', sans-serif;
     font-size: 10px;
     font-weight: 700;
@@ -884,7 +505,7 @@ body {
 #contacta-con-nosotros-2181-80 {
     width: 95px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Inter', sans-serif;
     font-size: 8px;
     font-weight: 600;
@@ -893,7 +514,7 @@ body {
 #retirada-de-productos-y-seguridad-2181-81 {
     width: 136px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Inter', sans-serif;
     font-size: 8px;
     font-weight: 600;
@@ -902,32 +523,63 @@ body {
 #manual-de-instrucciones-2181-82 {
     width: 98px;
     height: 19px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Inter', sans-serif;
     font-size: 8px;
     font-weight: 600;
     line-height: 10px;
 }
-#group-23-2181-85 {
+#fondo-footer {
+    position: absolute;
+    left: 0px;
+    top: 3596px;
+    width: 402px;
+    height: 324px;
+    background-image: url('images/FONDO FOOTER.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+#logo-footer {
+    position: absolute;
+    left: 113px;
+    top: 3605px;
+    width: 176px;
+    height: 100px;
+    background-image: url('images/LOGO FOOTER.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 2;
+}
+#redes-sociales {
     position: absolute;
     left: 136px;
     top: 3848px;
     width: 130px;
     height: 29px;
-    background-image: url('images/group_23.svg');
+    background-image: url('images/REDES SOCIALES.png');
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
+    z-index: 5;
 }
+
 #este-sitio-web-es-una-pgina-de-fans-independiente-y-no-est-afiliada-asociada-autorizada-respaldada-ni-conectada-oficialmente-de-ninguna-manera-con-riot-games-netflix-fortiche-production-ni-ninguna-de-sus-subsidiarias-o-afiliadas-todo-el-contenido-visual-personajes-nombres-y-marcas-relacionadas-con-arcane-y-league-of-legends-son-propiedad-exclusiva-de-riot-games-y-sus-respectivos-creadores-2181-70 {
     position: absolute;
     left: 18px;
     top: 3888px;
     width: 372px;
     height: 32px;
-    color: #1E1E1E;
+    color: #000000;
     font-family: 'Poppins', sans-serif;
     font-size: 6px;
     line-height: 8px;
     text-align: center;
+    z-index: 5;
 }
+
+
+
