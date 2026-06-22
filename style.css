@@ -257,7 +257,7 @@ body {
     width: 418px;
     height: 275px;
     background-image: url('images/diseno_sin_titulo__8_-photoroom_1.png');
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
@@ -269,7 +269,7 @@ body {
     width: 407px;
     height: 272px;
     background-image: url('images/diseno_sin_titulo__7_-photoroom_1.png');
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
@@ -281,7 +281,7 @@ body {
     width: 436px;
     height: 288px;
     background-image: url('images/jinx_pistola.png');
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
@@ -292,6 +292,7 @@ body {
     top: 1976px;
     width: 779px;
     height: 887px;
+    clip-path: polygon(0 0, 100% 5%, 100% 100%, 0% 100%);
 }
 #mask-group-2144-18 {
     position: absolute;
